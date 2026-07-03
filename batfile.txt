@@ -1,0 +1,10 @@
+cd C:\Users\gasde\CLionProjects\bro\bin\Debug
+bro.exe < 01-example.input1.txt > 01output.txt 2>NUL
+fc /N 01-example.expected.txt 01output.txt || pause
+
+bro.exe < 02-alignment.input1.txt > 02output.txt 2>NUL
+fc /N 02-alignment.expected.txt 02output.txt || pause
+
+bro.exe < 03-scaling.input1.txt > 03output.txt 2>NUL
+fc /N 03output.txt 03-scaling.expected.txt || pause
+pause
